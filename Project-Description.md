@@ -10,6 +10,12 @@ Our solution is a free, open source, online publishing system (we need a name) t
 ##### Background Information
 [https://web.archive.org/web/20130913053433/http:/www.internetevolution.com/author.asp?section_id=984&doc_id=193015](https://web.archive.org/web/20130913053433/http:/www.internetevolution.com/author.asp?section_id=984&doc_id=193015)
 
+[https://scholarlyoa.files.wordpress.com/2015/01/criteria-2015.pdf](https://scholarlyoa.files.wordpress.com/2015/01/criteria-2015.pdf)
+
+[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1525322/](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1525322/)
+
+[http://publicationethics.org/files/Principles%20of%20Transparency%20and%20Best%20Practice%20in%20Scholarly%20Publishing.pdf](http://publicationethics.org/files/Principles%20of%20Transparency%20and%20Best%20Practice%20in%20Scholarly%20Publishing.pdf)
+
 ## Project Plan
 
 ##### Sprints
