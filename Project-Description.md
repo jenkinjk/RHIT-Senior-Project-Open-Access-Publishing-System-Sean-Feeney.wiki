@@ -30,6 +30,6 @@ On top of this, we plan to use Selenium for unit testing functionality of our ev
 
 
 
-[Live Google Doc](https://docs.google.com/document/d/1WiDci8vw6og6OHGGAJnCIpE2djZqEO792otl1qlUNIU)
+[Live Google Doc](https://docs.google.com/document/d/1WiDci8vw6og6OHGGAJnCIpE2djZqEO792otl1qlUNIU/edit?usp=sharing)
 
 
