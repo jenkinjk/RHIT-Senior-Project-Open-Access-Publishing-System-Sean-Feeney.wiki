@@ -7,6 +7,9 @@ Our solution is a free, open source, online publishing system (we need a name) t
 [General Use Case Scenario Diagram](http://i61.tinypic.com/b7mjp0.jpg)
 [Senior Project Diagram](http://i58.tinypic.com/dxnvvq.jpg)
 
+##### Background Information
+[https://web.archive.org/web/20130913053433/http:/www.internetevolution.com/author.asp?section_id=984&doc_id=193015](https://web.archive.org/web/20130913053433/http:/www.internetevolution.com/author.asp?section_id=984&doc_id=193015)
+
 ## Project Plan
 
 ##### Sprints
