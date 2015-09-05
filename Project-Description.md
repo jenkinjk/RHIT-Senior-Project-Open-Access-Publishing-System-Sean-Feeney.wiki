@@ -5,6 +5,7 @@ The problem we are attempting to solve is that online scholarly journal publishe
 Our solution is a free, open source, online publishing system (we need a name) that allows authors to easily submit articles to be peer reviewed, and allows readers to efficiently search through the sum collection of reviewed articles.  We would also like to include a social-media-inspired functionality: the ability for readers with accounts to upvote or downvote articles, maintain a list of their favorite articles, follow their favorite authors and see what articles they are involved in or endorse.  
 
 [General Use Case Scenario Diagram](http://i61.tinypic.com/b7mjp0.jpg)
+
 [Senior Project Diagram](http://i58.tinypic.com/dxnvvq.jpg)
 
 ##### Background Information
