@@ -1,4 +1,5 @@
-### Problem Statement
+# Problem Statement
+##### Problem Statement
 
 The problem we are attempting to solve is that online scholarly journal publishers charge heavy fees for the use of their articles.  These fees inhibit the free flow of tacit knowledge, go only to the online journals themselves, not to supporting the papers’ authors.  These authors are in some cases actually required to pay a fee to have their paper included in the journal, since their goal is a wide distribution of their article.  In the spirit of freedom of information, some authors have begun hosting their papers for free on their own personal websites, also known as “green publishing”.  This solution, however, has the problem of increased work for the authors and decreased usability for readers.  Since authors post their papers on separate sites, readers must navigate to each author’s homepage individually instead of having all of the information gathered together in one place.  
 
